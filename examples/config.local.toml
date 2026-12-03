@@ -51,6 +51,9 @@ title_must = 'дизайн|design|\bUX\b|\bUI\b'
 # Telegram: имена открытых каналов с вакансиями (то, что стоит после t.me/).
 # Добавьте каналы своей профессии.
 telegram_channels = ["geekjobs", "hcareers_jobs"]
+# "web" — открытые каналы, вход не нужен. "telethon" — ещё и те, что не видны
+# в браузере: нужен свой ключ Telegram, шаги в README.
+telegram_backend = "web"
 
 # Запросы для Habr Career и SuperJob.
 habr_queries = ["дизайнер", "designer"]
