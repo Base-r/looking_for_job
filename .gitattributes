@@ -1,0 +1,4 @@
+# Windows-скрипты работают только с переводами строк Windows (важно для ZIP с GitHub)
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.vbs text eol=crlf

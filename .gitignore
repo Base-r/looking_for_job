@@ -1,0 +1,25 @@
+# Окружение
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Секреты — не в git
+.env
+
+# Личные данные прогона (пускы, история, логи)
+data/
+
+
+# Личные настройки: контакты и ID резюме
+snpr/config.local.toml
+
+# Резюме и стиль писем
+/profile.md
+/letter_style.md
+
+# Сторонний код: своя лицензия и встроенные ключи — ставится отдельно
+hh-applicant-tool/
+# сессия Telegram = доступ к аккаунту
+*.session
+*.session-journal
