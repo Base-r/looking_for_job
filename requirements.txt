@@ -1,0 +1,6 @@
+# Доступ к hh.ru: отдельный проект со своей некоммерческой лицензией.
+# Версия закреплена: с другими бот не проверялся.
+hh-applicant-tool @ https://github.com/s3rgeym/hh-applicant-tool/archive/833cb6584c2941296faef750ab275eaa9faf08bc.zip
+requests>=2.32
+pillow>=12
+telethon>=1.45,<2
